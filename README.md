@@ -11,23 +11,24 @@
 
 **종이 질감 그대로 올려두는 Windows 데스크톱 메모장**
 
-기본 노란 포스트잇 대신, 내 책상과 바탕화면 분위기에 어울리는 종이 메모지.<br />
-회원가입도, 월 구독도 없이 내 PC 안에 조용히 저장되는 가벼운 네이티브 앱입니다.
+기본 노란 포스트잇 대신, 내 책상과 바탕화면 분위기에 어울리는 감성 스티커 메모지.<br />
+회원가입도, 월 구독도, 광고도 없이 내 PC 안에 조용히 저장되는 가벼운 네이티브 앱입니다.
 
 <br />
 
-[![Latest Release](https://img.shields.io/github/v/release/dam2gik/papedot-releases?label=최신%20버전&color=1C1917&style=for-the-badge)](https://github.com/dam2gik/papedot-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-57534E?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/dam2gik/papedot-releases/releases/latest)
-[![Price](https://img.shields.io/badge/무료%20다운로드-로컬%20저장-8C6D46?style=for-the-badge)](https://github.com/dam2gik/papedot-releases/releases/latest)
+![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-1C1917?style=for-the-badge&logo=windows&logoColor=white)
+![Store](https://img.shields.io/badge/Microsoft%20Store-출시%20준비%20중-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+![Local](https://img.shields.io/badge/100%25%20로컬%20저장-구독·광고%20없음-8C6D46?style=for-the-badge)
 
 <br />
 
-### [최신 버전 다운로드 페이지 바로가기 (Windows · 무료)](https://github.com/dam2gik/papedot-releases/releases/latest)
+### Microsoft Store 공식 출시 준비 중 (7일 무료 체험 지원)
 
 <sub>
-  최신 릴리즈 페이지의 <strong>Assets</strong>에서 <code>Papedot_..._x64-setup.exe</code> (권장) 또는 <code>.msi</code> 파일을 선택해 설치하세요.
+  Microsoft 공식 서명 &amp; 자동 업데이트로 안전하게 설치하실 수 있도록 스토어 심사 중입니다.<br />
+  <a href="./PRIVACY.md">개인정보 처리방침 (Privacy Policy)</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/dam2gik/papedot-releases/releases">전체 버전 이력</a>
+  문의: <a href="mailto:dam2gik@gmail.com">dam2gik@gmail.com</a>
 </sub>
 
 </div>
@@ -59,9 +60,9 @@
 
 ## 주요 기능
 
-### 1. 바탕화면에 어울리는 종이 질감과 테마
+### 1. 13종 이상의 감성 앱 테마 & 종이 질감 커스텀
+- **다채로운 앱 테마**: Y2K 베이퍼, 프루티거 에어로, 레트로 맥 OS, 크림 소다, 스위스 바우하우스, 미드나잇 라벤더, 교토 에스프레소 등
 - **5가지 종이 패턴**: 무지 · 줄노트 · 모눈 격자 · 도트 · 공책 여백선(빨간 세로줄 + 파란 가로줄)
-- **엄선된 기본 프리셋**: 줄노트 공책, 페이퍼 그리드, 말차 라떼, 버터 옐로우, 체리 블라썸, 미드나잇 다크, 라이트/스모크 글래스 등
 - **세밀한 디자인 조절**: 배경·헤더 색상(단색/그라데이션/이미지), 글꼴(Pretendard · 감성 명조 · 개발자 모노 · 둥근 고딕), 글자 크기, 여백, 투명도, 테두리 스타일
 - **테마 코드 공유**: 내가 만든 메모 스타일을 짧은 코드(`PAPEDOT-THEME:...`)로 복사해 친구와 그대로 공유할 수 있어요.
 
@@ -124,55 +125,37 @@
 
 ---
 
-## 설치 및 업데이트 안내
+## 데이터 저장 & 프라이버시
 
-### 1. 설치 방법
-1. [**최신 릴리즈 페이지**](https://github.com/dam2gik/papedot-releases/releases/latest)에서 `Papedot_..._x64-setup.exe` 파일을 내려받아 실행합니다.
-2. 설치가 끝나면 시스템 트레이(작업 표시줄 우측 하단)에 `P.` 아이콘이 나타나며, 더블클릭으로 메인 창을 열 수 있습니다.
-
-> [!NOTE]
-> **Windows의 PC 보호(SmartScreen) 창이 뜨는 경우**
-> 개인 개발자가 배포하는 무료 앱은 초기에 인증서 신뢰도가 쌓이기 전까지 Windows 보안 경고 화면이 표시될 수 있습니다.
-> **`추가 정보`** 를 누른 뒤 **`실행`** 버튼을 클릭하면 정상적으로 설치됩니다. (설치파일은 Tauri 공식 업데이터 개인키로 전자서명되어 배포됩니다.)
-
-### 2. 자동 업데이트
-- 새 버전이 출시되면 앱 내 **설정 → 일반 → 업데이트 확인**에서 클릭 한 번으로 최신 버전으로 자동 업데이트됩니다.
-
-### 3. 데이터 저장 & 프라이버시
 - **외부 서버 전송 없음**: 작성한 모든 메모, 이미지, 스티커, 리마인더는 오직 사용자 PC 내부에만 저장됩니다.
 - **저장 경로**: `%APPDATA%\com.papedot.desktop`
 - 메인 창 **설정 → 일반 → 데이터 폴더 열기**로 언제든 JSON 및 첨부 이미지를 직접 백업할 수 있습니다.
+- 자세한 내용은 [개인정보 처리방침 (PRIVACY.md)](./PRIVACY.md)을 참고해 주세요.
 
 ---
 
 ## 자주 묻는 질문 (FAQ)
 
 <details>
-<summary><strong>Q. 정말 무료인가요? 로그인이 필요한가요?</strong></summary>
+<summary><strong>Q. 구독제인가요? 로그인이 필요한가요?</strong></summary>
 
-네, 별도의 회원가입이나 로그인 없이 Windows에서 무료로 바로 사용할 수 있습니다. 작성한 메모는 외부 클라우드로 전송되지 않고 내 PC에만 저장됩니다.
+아니요! 별도의 회원가입이나 로그인, 월 구독료, 광고 없이 Microsoft Store에서 1회 구매로 평생 소장하며 사용할 수 있습니다. 구매 전 7일 무료 체험도 지원합니다.
 </details>
 
 <details>
 <summary><strong>Q. 메모리나 CPU를 많이 차지하나요?</strong></summary>
 
-Rust + Tauri v2 기반으로 제작되어 Electron 기반 앱 대비 설치 용량(약 5.2 MB)과 메모리 사용량이 매우 가볍습니다.
-</details>
-
-<details>
-<summary><strong>Q. 이전 이름(mememo)을 쓰고 있었는데 메모를 옮길 수 있나요?</strong></summary>
-
-`Papedot`은 독립된 데이터 폴더(`%APPDATA%\com.papedot.desktop`)를 사용합니다. 기존 `%APPDATA%\com.mememo.desktop` 폴더 안의 `notes.json`, `reminders.json`, `assets` 폴더를 새 경로로 복사한 뒤 Papedot을 실행하면 기존 메모와 이미지를 그대로 이어서 쓸 수 있습니다.
+Rust + Tauri v2 기반으로 제작되어 Electron 기반 앱 대비 설치 용량(약 5.8 MB)과 메모리 사용량이 매우 가볍습니다.
 </details>
 
 <details>
 <summary><strong>Q. 버그 제보나 기능 제안은 어디서 하나요?</strong></summary>
 
-이 저장소의 <a href="https://github.com/dam2gik/papedot-releases/issues">Issues</a> 탭에 편하게 남겨주시면 다음 업데이트에 반영하겠습니다.
+이 저장소의 <a href="https://github.com/dam2gik/papedot-releases/issues">Issues</a> 탭 또는 개발자 이메일(<a href="mailto:dam2gik@gmail.com">dam2gik@gmail.com</a>)로 편하게 남겨주시면 다음 업데이트에 반영하겠습니다.
 </details>
 
 ---
 
 <div align="center">
-  <sub>Made with care for calmer desktops · <strong>Papedot</strong></sub>
+  <sub>Made with care for calmer desktops · <strong>Papedot</strong> by dam2gik</sub>
 </div>
